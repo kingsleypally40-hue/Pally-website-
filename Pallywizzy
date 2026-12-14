@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pally Website</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: lime;
+        }
+
+        button {
+            background: lime;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Pally Website!</h1>
+
+    <p>My first website is working!</p>
+
+    <button onclick="alert('Welcome, Pally!')">
+        Click Me
+    </button>
+
+</body>
+</html>
